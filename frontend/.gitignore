@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit real API keys or DB secrets)
+.env
+.env.local
+.env.*.local
+
+# Expo & React Native caches
+.expo/
+dist/
+web-build/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+*.log
